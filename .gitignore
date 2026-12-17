@@ -1,0 +1,16 @@
+# Virtual env
+.venv/
+.venv-1/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+weather_cache.db
+*.db-journal
+*.mp4
+*.mkv
+*.mov
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
